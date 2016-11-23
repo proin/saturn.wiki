@@ -13,5 +13,5 @@
 ## Documents
 
 - [System Requirement](https://github.com/proin/saturn/wiki/System-Requirement)
-- [Installation]()
+- [Installation](https://github.com/proin/saturn/wiki/Installation)
 - [How To Use]()
