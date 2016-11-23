@@ -1,0 +1,3 @@
+- Node.js version upper than 6.x.x (stable or lts recommanded)
+- Only tested Chrome Browser
+- Bower & [LWOT](http://github.com/searble/lwot) is installed
