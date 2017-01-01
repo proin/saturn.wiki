@@ -4,7 +4,7 @@
 
 > Saturn is opensource, Machine Learning Framework. demo in [here](http://saturn.proinlab.com)!
 
-![Image of Graph](images/sort.gif?raw=true)
+![Image of Graph](wiki/images/sort.gif?raw=true)
 
 ## Features
 
